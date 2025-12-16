@@ -70,13 +70,13 @@ dependencies:
     version: 0.1.9(@types/react-dom@18.2.14)(@types/react@18.2.31)(framer-motion@10.16.4)(react-dom@18.2.0)(react@18.2.0)
   '@trpc/client':
     specifier: 11.1.1
-    version: 11.1.1(@trpc/server@11.1.1)(typescript@5.8.3)
+    version: 11.1.1(@trpc/server@11.8.0)(typescript@5.8.3)
   '@trpc/react-query':
     specifier: 11.1.1
-    version: 11.1.1(@tanstack/react-query@5.74.4)(@trpc/client@11.1.1)(@trpc/server@11.1.1)(react-dom@18.2.0)(react@18.2.0)(typescript@5.8.3)
+    version: 11.1.1(@tanstack/react-query@5.74.4)(@trpc/client@11.1.1)(@trpc/server@11.8.0)(react-dom@18.2.0)(react@18.2.0)(typescript@5.8.3)
   '@trpc/server':
-    specifier: 11.1.1
-    version: 11.1.1(typescript@5.8.3)
+    specifier: 11.8.0
+    version: 11.8.0(typescript@5.8.3)
   '@xterm/addon-fit':
     specifier: ^0.9.0
     version: 0.9.0(@xterm/xterm@5.4.0)
@@ -627,8 +627,8 @@ packages:
       tslib: 2.8.1
     dev: false
 
-  /@emnapi/runtime@1.4.3:
-    resolution: {integrity: sha512-pBPWdu6MLKROBX05wSNKcNb++m5Er+KQ9QkB+WVM+pW2Kx9hoSrVTnu3BdkI5eBLZoKu/J6mW/B6i6bJB2ytXQ==}
+  /@emnapi/runtime@1.7.1:
+    resolution: {integrity: sha512-PVtJr5CmLwYAU9PZDMITZoR5iAOShYREoR45EyyLrbntV50mdePTgUn4AmOw90Ifcj+x2kRjdzr1HP3RrNiHGA==}
     requiresBuild: true
     dependencies:
       tslib: 2.8.1
@@ -1115,7 +1115,7 @@ packages:
     cpu: [wasm32]
     requiresBuild: true
     dependencies:
-      '@emnapi/runtime': 1.4.3
+      '@emnapi/runtime': 1.7.1
     dev: true
     optional: true
 
@@ -3174,17 +3174,17 @@ packages:
       - '@types/react-dom'
     dev: false
 
-  /@trpc/client@11.1.1(@trpc/server@11.1.1)(typescript@5.8.3):
+  /@trpc/client@11.1.1(@trpc/server@11.8.0)(typescript@5.8.3):
     resolution: {integrity: sha512-Beiv56hlt+ARbijtUsCQOvKJw/FkfuVk4W9TzJl285iIJw8iCA3ZTwTG9GjIeSgeR7d2MyOeUbI26LV255n33A==}
     peerDependencies:
       '@trpc/server': 11.1.1
       typescript: '>=5.7.2'
     dependencies:
-      '@trpc/server': 11.1.1(typescript@5.8.3)
+      '@trpc/server': 11.8.0(typescript@5.8.3)
       typescript: 5.8.3
     dev: false
 
-  /@trpc/react-query@11.1.1(@tanstack/react-query@5.74.4)(@trpc/client@11.1.1)(@trpc/server@11.1.1)(react-dom@18.2.0)(react@18.2.0)(typescript@5.8.3):
+  /@trpc/react-query@11.1.1(@tanstack/react-query@5.74.4)(@trpc/client@11.1.1)(@trpc/server@11.8.0)(react-dom@18.2.0)(react@18.2.0)(typescript@5.8.3):
     resolution: {integrity: sha512-TzKwTBsohUS23vusIIYJpFVp1p1rjEryTv9YCRnHtR6oDxR7W0aLh/TYyQ4chAhQ9edmdhVKeUetAQpF5HvUTA==}
     peerDependencies:
       '@tanstack/react-query': ^5.67.1
@@ -3195,15 +3195,15 @@ packages:
       typescript: '>=5.7.2'
     dependencies:
       '@tanstack/react-query': 5.74.4(react@18.2.0)
-      '@trpc/client': 11.1.1(@trpc/server@11.1.1)(typescript@5.8.3)
-      '@trpc/server': 11.1.1(typescript@5.8.3)
+      '@trpc/client': 11.1.1(@trpc/server@11.8.0)(typescript@5.8.3)
+      '@trpc/server': 11.8.0(typescript@5.8.3)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
       typescript: 5.8.3
     dev: false
 
-  /@trpc/server@11.1.1(typescript@5.8.3):
-    resolution: {integrity: sha512-ZjPN3ypBHvGMAlMgeZPrxlRcH/3dn4AK0s5Ph1z+E6uiAvIQVCj7ZoMlXeeBsIy4THGDAk953jHVW2kMnlbb4g==}
+  /@trpc/server@11.8.0(typescript@5.8.3):
+    resolution: {integrity: sha512-DphyQnLuyX2nwJCQGWQ9zYz4hZGvRhSBqDhQ0SH3tDhQ3PU4u68xofA0pJ741Ir4InEAFD+TtJVLAQy+wVOkiQ==}
     peerDependencies:
       typescript: '>=5.7.2'
     dependencies:
